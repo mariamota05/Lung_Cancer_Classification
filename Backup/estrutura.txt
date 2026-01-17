@@ -1,0 +1,21 @@
+introdução
+Business Understanding
+Imports
+
+Data extraction pylidc
+Analise do pylidc
+moda de colunas
+
+funções de preprocessamento de imagens
+extração radiomics
+eliminar colunas desnecessárias
+
+merge
+
+Feature Importance and Selection
+
+Training Models
+
+comparar resultados
+
+fim

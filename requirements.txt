@@ -1,0 +1,25 @@
+radiomics
+scikit-image
+ipyvolume
+# Core scientific stack (must be installed first for pyradiomics to build)
+numpy==1.24.4
+scipy==1.10.1
+
+# Radiomics
+pyradiomics==3.0.1
+
+# Data manipulation & ML
+pandas==1.5.3
+scikit-learn==1.2.2
+
+# Visualization
+matplotlib==3.7.2
+seaborn==0.12.2
+SimpleITK==2.2.1
+
+# Others
+pylidc==0.2.3
+pydicom==2.3.1
+pyyaml==6.0
+openpyxl==3.1.5
+xlrd==2.0.2
